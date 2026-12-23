@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wooden shed M333K in 3D | Timbela demo</title>
+<meta name="description" content="View the Timbela wooden shed M333K in 3D and try out wood finishes and roof coverings.">
+<link rel="icon" href="data:,">
+<link rel="modulepreload" href="vendor/three.min.js"><link rel="modulepreload" href="house.js"><link rel="modulepreload" href="props.js">
+<link rel="preload" as="image" href="assets/tex/pine.webp" crossorigin><link rel="preload" as="image" href="assets/tex/garden_s.webp" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage" aria-label="3D view of the shed">
+  <canvas id="view" tabindex="0" role="img" aria-label="Wooden shed M333K in a garden. Drag to rotate, scroll to zoom, or use the arrow keys and plus and minus."></canvas>
+  <div id="labels" aria-hidden="true"></div>
+  <header><img src="assets/logo.webp" width="77" height="42" alt="Timbela"><span>3D demo</span></header>
+  <div id="views" role="group" aria-label="Camera view">
+    <button data-view="start" aria-pressed="true">Overview</button><button data-view="front">Front</button><button data-view="side">Side</button><button data-view="back">Back</button><button data-view="eye">Eye level</button>
+  </div>
+  <p id="hint">Drag to rotate, scroll or pinch to zoom</p>
+  <div id="load"><i></i><p>Building your shed</p></div>
+</main>
+<aside id="panel">
+  <div class="title"><h1>Wooden shed M333K</h1><p>401 × 493 cm, 20 m²</p></div>
+  <section>
+    <h2 id="h-wood">Wood finish <output id="o-wood"></output></h2>
+    <div class="swatches" id="wood" role="radiogroup" aria-labelledby="h-wood"></div>
+  </section>
+  <section>
+    <h2 id="h-roof">Roof covering <output id="o-roof"></output></h2>
+    <div class="shapes" id="roof" role="radiogroup" aria-labelledby="h-roof"></div>
+    <div id="tilecolor"><h3 id="h-tile">Shingle colour <output id="o-tile"></output></h3><div class="swatches" id="tile" role="radiogroup" aria-labelledby="h-tile"></div></div>
+  </section>
+  <section>
+    <h2 id="h-floor">Floor</h2>
+    <div class="seg" id="floor" role="radiogroup" aria-labelledby="h-floor"></div>
+  </section>
+  <section>
+    <h2>Get a feel for it</h2>
+    <label class="switch"><span>Dimensions</span><input type="checkbox" id="t-dims"><i></i></label>
+    <label class="switch"><span>Person, 1.80 m tall</span><input type="checkbox" id="t-person"><i></i></label>
+    <label class="switch"><span>Look inside with example contents</span><input type="checkbox" id="t-inside"><i></i></label>
+  </section>
+  <p class="note">Colours on screen are a guide. Stain looks different on every piece of wood.</p>
+</aside>
+<script type="module" src="main.js"></script>
+</body>
+</html>
